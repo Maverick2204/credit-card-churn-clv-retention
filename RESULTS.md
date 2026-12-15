@@ -41,15 +41,15 @@ Every number below is written by `src/report.py` from `outputs/results.json`, wh
 
 ## Strategy comparison (save rate 20%, offer cost $25, budget $10,000)
 
-| Strategy | Targeted | Cost | Value saved | Net return | ROI | Value saved on actual churn labels |
-|---|---|---|---|---|---|---|
-| No campaign | 0 | $0 | $0 | **$0** | n/a | $0 |
-| Blanket (everyone) | 10,127 | $253,175 | $78,591 | **-$174,584** | -69.0% | $64,076 |
-| Top 10% by churn probability | 1,013 | $25,325 | $20,277 | **-$5,048** | -19.9% | $15,444 |
-| Value-based (gain > 0) | 869 | $21,725 | $41,972 | **$20,247** | 93.2% | $33,938 |
-| Value-based, budget $10,000 | 400 | $10,000 | $26,668 | **$16,668** | 166.7% | $20,713 |
+| Strategy | Targeted | Cost | Value saved | Net return | ROI | Value saved on actual churn labels | Net return on actual labels |
+|---|---|---|---|---|---|---|---|
+| No campaign | 0 | $0 | $0 | **$0** | n/a | $0 | $0 |
+| Blanket (everyone) | 10,127 | $253,175 | $78,591 | **-$174,584** | -69.0% | $64,076 | -$189,099 |
+| Top 10% by churn probability | 1,013 | $25,325 | $20,277 | **-$5,048** | -19.9% | $15,444 | -$9,881 |
+| Value-based (gain > 0) | 869 | $21,725 | $41,972 | **$20,247** | 93.2% | $33,938 | $12,213 |
+| Value-based, budget $10,000 | 400 | $10,000 | $26,668 | **$16,668** | 166.7% | $20,713 | $10,713 |
 
-Value saved uses model probabilities (what the bank knows when it decides). The last column re-computes it with real churn outcomes as a check.
+Value saved uses model probabilities (what the bank knows when it decides). The last two columns re-compute it with real churn outcomes as a check. They are lower for every strategy: customers who actually churned have lower CLV than the model's probabilities imply (their spend was already falling), and ranking by predicted gain also picks some customers whose risk the model over-states. Treat the model-based figures as optimistic.
 
 ## Stress test (value-based list fixed at base assumptions, then re-valued)
 

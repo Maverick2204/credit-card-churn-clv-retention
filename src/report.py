@@ -67,13 +67,16 @@ def build(R):
          "",
          f"## Strategy comparison (save rate {pct(camp['save_rate'], 0)}, offer cost {usd(camp['offer_cost'])}, "
          f"budget {usd(camp['budget'])})",
-         table(["Strategy", "Targeted", "Cost", "Value saved", "Net return", "ROI", "Value saved on actual churn labels"],
+         table(["Strategy", "Targeted", "Cost", "Value saved", "Net return", "ROI", "Value saved on actual churn labels", "Net return on actual labels"],
                [[s["strategy"], f"{s['customers_targeted']:,}", usd(s["cost_usd"]), usd(s["value_saved_usd"]),
-                 f"**{usd(s['net_return_usd'])}**", pct(s["roi"]), usd(s["value_saved_actual_labels_usd"])]
+                 f"**{usd(s['net_return_usd'])}**", pct(s["roi"]), usd(s["value_saved_actual_labels_usd"]),
+                 usd(s["net_return_actual_labels_usd"])]
                 for s in t["strategies"]]),
          "",
-         "Value saved uses model probabilities (what the bank knows when it decides). The last column re-computes it "
-         "with real churn outcomes as a check.",
+         "Value saved uses model probabilities (what the bank knows when it decides). The last two columns re-compute it "
+         "with real churn outcomes as a check. They are lower for every strategy: customers who actually churned have "
+         "lower CLV than the model's probabilities imply (their spend was already falling), and ranking by predicted "
+         "gain also picks some customers whose risk the model over-states. Treat the model-based figures as optimistic.",
          "",
          "## Stress test (value-based list fixed at base assumptions, then re-valued)",
          table(["Save rate", "Offer cost", "Margin multiplier", "Net return (fixed list)", "ROI (fixed list)",

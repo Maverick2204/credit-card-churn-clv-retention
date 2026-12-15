@@ -19,6 +19,7 @@ def evaluate(name, mask, p, clv, save_rate, offer_cost, actual=None):
            "net_return_usd": saved - cost, "roi": (saved - cost) / cost if cost else np.nan}
     if actual is not None:  # same sum using the real churn outcome instead of the model's probability
         row["value_saved_actual_labels_usd"] = float((np.asarray(actual)[mask] * save_rate * np.asarray(clv)[mask]).sum())
+        row["net_return_actual_labels_usd"] = row["value_saved_actual_labels_usd"] - cost
     return row
 
 

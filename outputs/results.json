@@ -154,7 +154,8 @@
         "value_saved_usd": 0.0,
         "net_return_usd": 0.0,
         "roi": NaN,
-        "value_saved_actual_labels_usd": 0.0
+        "value_saved_actual_labels_usd": 0.0,
+        "net_return_actual_labels_usd": 0.0
       },
       {
         "strategy": "Blanket (everyone)",
@@ -163,7 +164,8 @@
         "value_saved_usd": 78591.1958,
         "net_return_usd": -174583.8042,
         "roi": -0.6896,
-        "value_saved_actual_labels_usd": 64076.4472
+        "value_saved_actual_labels_usd": 64076.4472,
+        "net_return_actual_labels_usd": -189098.5528
       },
       {
         "strategy": "Top 10% by churn probability",
@@ -172,7 +174,8 @@
         "value_saved_usd": 20276.8806,
         "net_return_usd": -5048.1194,
         "roi": -0.1993,
-        "value_saved_actual_labels_usd": 15443.5697
+        "value_saved_actual_labels_usd": 15443.5697,
+        "net_return_actual_labels_usd": -9881.4303
       },
       {
         "strategy": "Value-based (gain > 0)",
@@ -181,7 +184,8 @@
         "value_saved_usd": 41971.6397,
         "net_return_usd": 20246.6397,
         "roi": 0.932,
-        "value_saved_actual_labels_usd": 33937.9398
+        "value_saved_actual_labels_usd": 33937.9398,
+        "net_return_actual_labels_usd": 12212.9398
       },
       {
         "strategy": "Value-based, budget $10,000",
@@ -190,7 +194,8 @@
         "value_saved_usd": 26668.3154,
         "net_return_usd": 16668.3154,
         "roi": 1.6668,
-        "value_saved_actual_labels_usd": 20713.1494
+        "value_saved_actual_labels_usd": 20713.1494,
+        "net_return_actual_labels_usd": 10713.1494
       }
     ],
     "value_based_profile": {
