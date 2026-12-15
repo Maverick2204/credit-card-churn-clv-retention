@@ -1,0 +1,20 @@
+{
+  "audit": {
+    "raw_columns": 23,
+    "dropped_naive_bayes_columns": 2,
+    "customers": 10127,
+    "columns_after_cleaning": 21,
+    "churners": 1627,
+    "churn_rate": 0.1607,
+    "null_cells": 0,
+    "duplicate_rows": 0,
+    "duplicate_ids": 0,
+    "unknown_counts": {
+      "Gender": 0,
+      "Education_Level": 1519,
+      "Marital_Status": 749,
+      "Income_Category": 1112,
+      "Card_Category": 0
+    }
+  }
+}

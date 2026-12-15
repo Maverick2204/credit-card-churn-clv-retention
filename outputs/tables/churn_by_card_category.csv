@@ -1,0 +1,5 @@
+Card_Category,customers,churners,churn_rate
+Blue,9436,1519,0.161
+Silver,555,82,0.1477
+Gold,116,21,0.181
+Platinum,20,5,0.25

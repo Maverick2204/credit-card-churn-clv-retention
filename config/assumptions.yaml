@@ -1,0 +1,30 @@
+# ALL VALUES BELOW ARE ASSUMPTIONS, NOT DATA.
+# The dataset has no revenue, cost or campaign information. Every number here is a judgement call
+# about a typical US credit-card issuer, fixed BEFORE any results were seen. All money is in USD.
+# Change a value here (or on the Assumptions sheet of outputs/business_case.xlsx) and re-run.
+
+seed: 42                       # one seed for every split, fold and model, so results reproduce exactly
+
+clv:
+  interchange_rate: 0.02       # issuer earns ~1.5-2.5% of card spend as interchange; 2% is a mid-point
+  net_interest_margin: 0.10    # ~20% card APR minus ~5% funding cost minus ~5% expected credit losses
+  annual_servicing_cost: 50    # USD per account per year: statements, fraud, call centre, systems
+  discount_rate: 0.10          # rough cost of equity for a card business; turns future margin into today's USD
+  horizon_years: 3             # card relationships are long, but 3 years keeps the forecast short and defensible
+
+campaign:
+  save_rate: 0.20              # share of would-be churners an offer keeps; NOT measured here, must be tested (see deck slide 5)
+  offer_cost: 25               # USD per targeted customer, e.g. a $25 statement credit or fee waiver; paid whether or not they would have stayed
+  budget: 10000                # USD fixed retention budget for the budget-constrained strategy
+  top_share: 0.10              # "top 10% by churn probability" strategy
+
+stress:
+  save_rates: [0.10, 0.20, 0.30]   # pessimistic / base / optimistic offer effectiveness
+  offer_cost_multipliers: [1.0, 1.5] # base cost and a 50% cost overrun
+  margin_multipliers: [1.0, 0.8]     # revenue rates (interchange and interest margin) at base and cut by 20%
+
+model:
+  # Features that may partly record churn already happening (see DECISIONS.md, leakage check).
+  behaviour_features: [Total_Trans_Amt, Total_Trans_Ct, Total_Amt_Chng_Q4_Q1, Total_Ct_Chng_Q4_Q1]
+  # Which model scores customers for the business case: "without_behaviour" (deployable) or "with_behaviour".
+  business_case_feature_set: without_behaviour
