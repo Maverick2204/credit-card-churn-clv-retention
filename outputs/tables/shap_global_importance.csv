@@ -1,0 +1,15 @@
+feature,mean_abs_shap
+Total_Revolving_Bal,1.0535
+Months_Inactive_12_mon,0.4851
+Contacts_Count_12_mon,0.4717
+Total_Relationship_Count,0.4044
+Credit_Limit,0.1272
+Avg_Utilization_Ratio,0.1201
+Months_on_book,0.1145
+Customer_Age,0.1141
+Education_Level,0.0822
+Gender,0.0771
+Income_Category,0.0553
+Dependent_count,0.0534
+Marital_Status,0.0378
+Card_Category,0.0045

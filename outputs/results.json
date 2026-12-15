@@ -58,5 +58,57 @@
       "test_top_decile_lift": 4.3913,
       "xgb_params": "{'learning_rate': 0.05, 'max_depth': 3}"
     }
-  ]
+  ],
+  "models": {
+    "feature_set": "without_behaviour",
+    "n_features": 14,
+    "xgb_params": {
+      "learning_rate": 0.05,
+      "max_depth": 3
+    },
+    "cv_auc_train": {
+      "logistic_regression": 0.785,
+      "xgboost": 0.877
+    },
+    "champion": "xgboost",
+    "cv_brier_champion": {
+      "raw": 0.0899,
+      "isotonic": 0.0896
+    },
+    "calibrated": true,
+    "test": {
+      "logistic_regression": {
+        "auc": 0.7536,
+        "pr_auc": 0.48,
+        "top_decile_lift": 3.5622,
+        "brier": 0.1109
+      },
+      "xgboost": {
+        "auc": 0.8619,
+        "pr_auc": 0.6306,
+        "top_decile_lift": 4.3913,
+        "brier": 0.0906
+      },
+      "xgboost_calibrated": {
+        "auc": 0.8622,
+        "pr_auc": 0.6321,
+        "top_decile_lift": 4.3299,
+        "brier": 0.0909
+      }
+    },
+    "full_book_oof": {
+      "auc": 0.8777,
+      "pr_auc": 0.638,
+      "top_decile_lift": 4.2827,
+      "brier": 0.0889
+    },
+    "full_book_oof_mean_p": 0.1603,
+    "top_shap_drivers": [
+      "Total_Revolving_Bal",
+      "Months_Inactive_12_mon",
+      "Contacts_Count_12_mon",
+      "Total_Relationship_Count",
+      "Credit_Limit"
+    ]
+  }
 }
