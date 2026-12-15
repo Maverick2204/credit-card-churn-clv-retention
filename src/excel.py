@@ -207,6 +207,7 @@ def main():
             for c in row:
                 if c.value is not None and not c.font.bold and c.font.color is None:
                     c.font = Font(name=F)
+    wb.calculation.fullCalcOnLoad = True  # openpyxl stores formulas without values; Excel computes them on open
     wb.save(OUT / "business_case.xlsx")
     print("wrote", OUT / "business_case.xlsx")
 

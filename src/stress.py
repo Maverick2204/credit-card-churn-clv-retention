@@ -41,7 +41,7 @@ def main():
           "blanket_base": break_even_save_rate(p, base["clv"].values, base["clv"].notna().values, camp["offer_cost"])}
     worst = grid.loc[grid["fixed_list_net_usd"].idxmin()]
     res = {"scenarios": grid.to_dict(orient="records"),
-           "break_even_save_rate": {k: round(v, 4) for k, v in be.items()},
+           "break_even_save_rate": {k: round(float(v), 6) for k, v in be.items()},
            "scenarios_fixed_list_positive": int((grid["fixed_list_net_usd"] > 0).sum()),
            "scenarios_total": len(grid),
            "worst_case_fixed_list": worst.to_dict()}

@@ -336,10 +336,10 @@
       }
     ],
     "break_even_save_rate": {
-      "value_based_list_base": 0.1035,
-      "value_based_list_cost_x1.5": 0.1553,
-      "value_based_list_actual_labels": 0.128,
-      "blanket_base": 0.6443
+      "value_based_list_base": 0.103522,
+      "value_based_list_cost_x1.5": 0.155283,
+      "value_based_list_actual_labels": 0.128028,
+      "blanket_base": 0.644283
     },
     "scenarios_fixed_list_positive": 7,
     "scenarios_total": 12,
