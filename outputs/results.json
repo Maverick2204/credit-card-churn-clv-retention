@@ -110,5 +110,18 @@
       "Total_Relationship_Count",
       "Credit_Limit"
     ]
+  },
+  "clv": {
+    "currency": "USD",
+    "annuity_factor": 2.4869,
+    "mean_annual_margin": 154.36,
+    "clv_mean": 383.88,
+    "clv_median": 380.89,
+    "clv_p10": 12.72,
+    "clv_p90": 708.68,
+    "clv_total_book": 3887535.0,
+    "customers_negative_clv": 848,
+    "clv_mean_churners": 196.92,
+    "clv_mean_stayers": 419.67
   }
 }
