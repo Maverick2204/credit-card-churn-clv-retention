@@ -123,5 +123,20 @@
     "customers_negative_clv": 848,
     "clv_mean_churners": 196.92,
     "clv_mean_stayers": 419.67
+  },
+  "segments": {
+    "total_value_at_risk_usd": 392956.0,
+    "top10pct_by_churn_prob": {
+      "customers": 1013,
+      "value_at_risk_usd": 101384.0,
+      "share_of_total_var": 0.258,
+      "actual_churn_rate": 0.6881
+    },
+    "high_risk_high_clv_cell": {
+      "customers": 861,
+      "value_at_risk_usd": 190332.0,
+      "share_of_total_var": 0.4844,
+      "actual_churn_rate": 0.2695
+    }
   }
 }
