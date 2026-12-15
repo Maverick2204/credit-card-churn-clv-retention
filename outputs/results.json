@@ -199,5 +199,160 @@
       "actual_churn_rate": 0.3774,
       "overlap_with_top10_risk": 276
     }
+  },
+  "stress": {
+    "scenarios": [
+      {
+        "save_rate": 0.1,
+        "offer_cost_usd": 25.0,
+        "margin_multiplier": 1.0,
+        "fixed_list_targeted": 869,
+        "fixed_list_net_usd": -739.1802,
+        "fixed_list_roi": -0.034,
+        "reoptimised_targeted": 294,
+        "reoptimised_net_usd": 3561.9455,
+        "reoptimised_roi": 0.4846
+      },
+      {
+        "save_rate": 0.1,
+        "offer_cost_usd": 25.0,
+        "margin_multiplier": 0.8,
+        "fixed_list_targeted": 869,
+        "fixed_list_net_usd": -5847.6294,
+        "fixed_list_roi": -0.2692,
+        "reoptimised_targeted": 158,
+        "reoptimised_net_usd": 1403.385,
+        "reoptimised_roi": 0.3553
+      },
+      {
+        "save_rate": 0.1,
+        "offer_cost_usd": 37.5,
+        "margin_multiplier": 1.0,
+        "fixed_list_targeted": 869,
+        "fixed_list_net_usd": -11601.6802,
+        "fixed_list_roi": -0.356,
+        "reoptimised_targeted": 105,
+        "reoptimised_net_usd": 1182.9524,
+        "reoptimised_roi": 0.3004
+      },
+      {
+        "save_rate": 0.1,
+        "offer_cost_usd": 37.5,
+        "margin_multiplier": 0.8,
+        "fixed_list_targeted": 869,
+        "fixed_list_net_usd": -16710.1294,
+        "fixed_list_roi": -0.5128,
+        "reoptimised_targeted": 36,
+        "reoptimised_net_usd": 372.0304,
+        "reoptimised_roi": 0.2756
+      },
+      {
+        "save_rate": 0.2,
+        "offer_cost_usd": 25.0,
+        "margin_multiplier": 1.0,
+        "fixed_list_targeted": 869,
+        "fixed_list_net_usd": 20246.6397,
+        "fixed_list_roi": 0.932,
+        "reoptimised_targeted": 869,
+        "reoptimised_net_usd": 20246.6397,
+        "reoptimised_roi": 0.932
+      },
+      {
+        "save_rate": 0.2,
+        "offer_cost_usd": 25.0,
+        "margin_multiplier": 0.8,
+        "fixed_list_targeted": 869,
+        "fixed_list_net_usd": 10029.7412,
+        "fixed_list_roi": 0.4617,
+        "reoptimised_targeted": 605,
+        "reoptimised_net_usd": 10922.4486,
+        "reoptimised_roi": 0.7221
+      },
+      {
+        "save_rate": 0.2,
+        "offer_cost_usd": 37.5,
+        "margin_multiplier": 1.0,
+        "fixed_list_targeted": 869,
+        "fixed_list_net_usd": 9384.1397,
+        "fixed_list_roi": 0.288,
+        "reoptimised_targeted": 496,
+        "reoptimised_net_usd": 11879.522,
+        "reoptimised_roi": 0.6387
+      },
+      {
+        "save_rate": 0.2,
+        "offer_cost_usd": 37.5,
+        "margin_multiplier": 0.8,
+        "fixed_list_targeted": 869,
+        "fixed_list_net_usd": -832.7588,
+        "fixed_list_roi": -0.0256,
+        "reoptimised_targeted": 295,
+        "reoptimised_net_usd": 5598.6736,
+        "reoptimised_roi": 0.5061
+      },
+      {
+        "save_rate": 0.3,
+        "offer_cost_usd": 25.0,
+        "margin_multiplier": 1.0,
+        "fixed_list_targeted": 869,
+        "fixed_list_net_usd": 41232.4595,
+        "fixed_list_roi": 1.8979,
+        "reoptimised_targeted": 1276,
+        "reoptimised_net_usd": 43457.5998,
+        "reoptimised_roi": 1.3623
+      },
+      {
+        "save_rate": 0.3,
+        "offer_cost_usd": 25.0,
+        "margin_multiplier": 0.8,
+        "fixed_list_targeted": 869,
+        "fixed_list_net_usd": 25907.1119,
+        "fixed_list_roi": 1.1925,
+        "reoptimised_targeted": 959,
+        "reoptimised_net_usd": 26062.267,
+        "reoptimised_roi": 1.0871
+      },
+      {
+        "save_rate": 0.3,
+        "offer_cost_usd": 37.5,
+        "margin_multiplier": 1.0,
+        "fixed_list_targeted": 869,
+        "fixed_list_net_usd": 30369.9595,
+        "fixed_list_roi": 0.932,
+        "reoptimised_targeted": 869,
+        "reoptimised_net_usd": 30369.9595,
+        "reoptimised_roi": 0.932
+      },
+      {
+        "save_rate": 0.3,
+        "offer_cost_usd": 37.5,
+        "margin_multiplier": 0.8,
+        "fixed_list_targeted": 869,
+        "fixed_list_net_usd": 15044.6119,
+        "fixed_list_roi": 0.4617,
+        "reoptimised_targeted": 605,
+        "reoptimised_net_usd": 16383.6729,
+        "reoptimised_roi": 0.7221
+      }
+    ],
+    "break_even_save_rate": {
+      "value_based_list_base": 0.1035,
+      "value_based_list_cost_x1.5": 0.1553,
+      "value_based_list_actual_labels": 0.128,
+      "blanket_base": 0.6443
+    },
+    "scenarios_fixed_list_positive": 7,
+    "scenarios_total": 12,
+    "worst_case_fixed_list": {
+      "save_rate": 0.1,
+      "offer_cost_usd": 37.5,
+      "margin_multiplier": 0.8,
+      "fixed_list_targeted": 869.0,
+      "fixed_list_net_usd": -16710.1294,
+      "fixed_list_roi": -0.5128,
+      "reoptimised_targeted": 36.0,
+      "reoptimised_net_usd": 372.0304,
+      "reoptimised_roi": 0.2756
+    }
   }
 }
