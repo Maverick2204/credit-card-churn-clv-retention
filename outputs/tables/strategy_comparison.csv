@@ -1,0 +1,6 @@
+strategy,customers_targeted,cost_usd,value_saved_usd,net_return_usd,roi,value_saved_actual_labels_usd
+No campaign,0,0,0.0,0.0,,0.0
+Blanket (everyone),10127,253175,78591.1958,-174583.8042,-0.6896,64076.4472
+Top 10% by churn probability,1013,25325,20276.8806,-5048.1194,-0.1993,15443.5697
+Value-based (gain > 0),869,21725,41971.6397,20246.6397,0.932,33937.9398
+"Value-based, budget $10,000",400,10000,26668.3154,16668.3154,1.6668,20713.1494

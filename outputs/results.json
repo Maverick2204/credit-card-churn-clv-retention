@@ -138,5 +138,66 @@
       "share_of_total_var": 0.4844,
       "actual_churn_rate": 0.2695
     }
+  },
+  "targeting": {
+    "assumptions": {
+      "save_rate": 0.2,
+      "offer_cost": 25,
+      "budget": 10000,
+      "top_share": 0.1
+    },
+    "strategies": [
+      {
+        "strategy": "No campaign",
+        "customers_targeted": 0,
+        "cost_usd": 0,
+        "value_saved_usd": 0.0,
+        "net_return_usd": 0.0,
+        "roi": NaN,
+        "value_saved_actual_labels_usd": 0.0
+      },
+      {
+        "strategy": "Blanket (everyone)",
+        "customers_targeted": 10127,
+        "cost_usd": 253175,
+        "value_saved_usd": 78591.1958,
+        "net_return_usd": -174583.8042,
+        "roi": -0.6896,
+        "value_saved_actual_labels_usd": 64076.4472
+      },
+      {
+        "strategy": "Top 10% by churn probability",
+        "customers_targeted": 1013,
+        "cost_usd": 25325,
+        "value_saved_usd": 20276.8806,
+        "net_return_usd": -5048.1194,
+        "roi": -0.1993,
+        "value_saved_actual_labels_usd": 15443.5697
+      },
+      {
+        "strategy": "Value-based (gain > 0)",
+        "customers_targeted": 869,
+        "cost_usd": 21725,
+        "value_saved_usd": 41971.6397,
+        "net_return_usd": 20246.6397,
+        "roi": 0.932,
+        "value_saved_actual_labels_usd": 33937.9398
+      },
+      {
+        "strategy": "Value-based, budget $10,000",
+        "customers_targeted": 400,
+        "cost_usd": 10000,
+        "value_saved_usd": 26668.3154,
+        "net_return_usd": 16668.3154,
+        "roi": 1.6668,
+        "value_saved_actual_labels_usd": 20713.1494
+      }
+    ],
+    "value_based_profile": {
+      "avg_churn_prob": 0.4217,
+      "avg_clv_usd": 643.37,
+      "actual_churn_rate": 0.3774,
+      "overlap_with_top10_risk": 276
+    }
   }
 }
