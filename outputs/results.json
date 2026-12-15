@@ -354,5 +354,26 @@
       "reoptimised_net_usd": 372.0304,
       "reoptimised_roi": 0.2756
     }
+  },
+  "holdout": {
+    "alpha": 0.05,
+    "power": 0.8,
+    "by_save_rate": {
+      "save_rate_0.10": {
+        "control_churn": 0.4217,
+        "treated_churn": 0.3795,
+        "n_per_arm": 2116
+      },
+      "save_rate_0.20": {
+        "control_churn": 0.4217,
+        "treated_churn": 0.3374,
+        "n_per_arm": 516
+      },
+      "save_rate_0.30": {
+        "control_churn": 0.4217,
+        "treated_churn": 0.2952,
+        "n_per_arm": 222
+      }
+    }
   }
 }
