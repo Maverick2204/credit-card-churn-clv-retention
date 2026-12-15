@@ -1,0 +1,5 @@
+feature_set,model,n_features,cv_auc_train,test_auc,test_pr_auc,test_top_decile_lift,xgb_params
+with_behaviour,logistic_regression,18,0.9242,0.9167,0.737,4.9441,
+with_behaviour,xgboost,18,0.9935,0.9931,0.9676,6.1417,"{'learning_rate': 0.1, 'max_depth': 4}"
+without_behaviour,logistic_regression,14,0.785,0.7536,0.48,3.5622,
+without_behaviour,xgboost,14,0.877,0.8619,0.6306,4.3913,"{'learning_rate': 0.05, 'max_depth': 3}"

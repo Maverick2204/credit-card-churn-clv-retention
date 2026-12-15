@@ -16,5 +16,47 @@
       "Income_Category": 1112,
       "Card_Category": 0
     }
-  }
+  },
+  "leakage": [
+    {
+      "feature_set": "with_behaviour",
+      "model": "logistic_regression",
+      "n_features": 18,
+      "cv_auc_train": 0.9242,
+      "test_auc": 0.9167,
+      "test_pr_auc": 0.737,
+      "test_top_decile_lift": 4.9441,
+      "xgb_params": ""
+    },
+    {
+      "feature_set": "with_behaviour",
+      "model": "xgboost",
+      "n_features": 18,
+      "cv_auc_train": 0.9935,
+      "test_auc": 0.9931,
+      "test_pr_auc": 0.9676,
+      "test_top_decile_lift": 6.1417,
+      "xgb_params": "{'learning_rate': 0.1, 'max_depth': 4}"
+    },
+    {
+      "feature_set": "without_behaviour",
+      "model": "logistic_regression",
+      "n_features": 14,
+      "cv_auc_train": 0.785,
+      "test_auc": 0.7536,
+      "test_pr_auc": 0.48,
+      "test_top_decile_lift": 3.5622,
+      "xgb_params": ""
+    },
+    {
+      "feature_set": "without_behaviour",
+      "model": "xgboost",
+      "n_features": 14,
+      "cv_auc_train": 0.877,
+      "test_auc": 0.8619,
+      "test_pr_auc": 0.6306,
+      "test_top_decile_lift": 4.3913,
+      "xgb_params": "{'learning_rate': 0.05, 'max_depth': 3}"
+    }
+  ]
 }
